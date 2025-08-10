@@ -1,6 +1,9 @@
 import streamlit as st
 
-st.title("🎈 My new app")
-st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
-)
+st.title("📸 Simple Camera App")
+
+# Streamlit's built-in camera input
+img = st.camera_input("Take a picture")
+
+if img:
+    st.image(img)
